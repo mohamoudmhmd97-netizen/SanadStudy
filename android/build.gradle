@@ -1,0 +1,34 @@
+buildscript {
+    ext.kotlin_version = '1.9.0' // تم إجبار المشروع على استخدام إصدار كوتلن المتوافق مع الفايربيز
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // تمرير إصدار كوتلن لملف بناء الأندرويد الأساسي
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+// إعدادات المستودعات الأساسية كما هي تماماً دون أي تغيير
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// تحديث مسار بناء المشروع ليكون متوافقاً مع النسخ الحديثة
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+// مهمة تنظيف المشروع
+tasks.register('clean', Delete) {
+    delete rootProject.buildDir
+}

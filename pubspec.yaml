@@ -1,0 +1,83 @@
+﻿name: sakina_app
+description: "ØªØ·Ø¨ÙŠÙ‚ Ø³ÙƒÙŠÙ†Ø© â€” Ø±ÙÙŠÙ‚Ùƒ Ø§Ù„Ø±ÙˆØ­ÙŠ Ø§Ù„ÙŠÙˆÙ…ÙŠ"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Firebase
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_storage: ^12.4.10
+
+  # Ø§Ù„ØµÙˆØª
+  just_audio: ^0.9.38
+  audio_session: ^0.1.18
+
+  # Ø§Ù„Ù…ÙˆÙ‚Ø¹ ÙˆØ§Ù„Ù‚Ø¨Ù„Ø©
+  geolocator: ^13.0.1
+  flutter_compass: ^0.8.0
+
+  # Ø§Ù„Ø¥Ø´Ø¹Ø§Ø±Ø§Øª (ØªÙ…Øª Ø¥Ø¶Ø§ÙØ© timezone Ùˆ flutter_timezone)
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  flutter_timezone: ^2.0.0
+
+  # Ù‚Ø§Ø¹Ø¯Ø© Ø§Ù„Ø¨ÙŠØ§Ù†Ø§Øª
+  sqflite: ^2.3.0
+  sqflite_common_ffi: 2.3.3
+  path: ^1.9.0
+
+  # Ø§Ù„Ø´Ø¨ÙƒØ©
+  http: ^1.6.0
+  dio: ^5.4.0
+
+  # Ø§Ù„Ù…Ù„ÙØ§Øª
+  path_provider: ^2.1.2
+
+  # Ø§Ù„Ø­Ø§Ù„Ø© ÙˆØ§Ù„ØªØ®Ø²ÙŠÙ†
+  flutter_bloc: ^8.1.5
+  shared_preferences: ^2.3.0
+
+  # Ø§Ù„Ù…ÙŠØ²Ø§Øª
+  share_plus: ^10.0.0
+  image_picker: ^1.1.0
+  url_launcher: ^6.3.0
+  intl: ^0.19.0
+  timeago: ^3.7.1
+  adhan: ^2.0.0 # Ø£Ùˆ Ø£Ø­Ø¯Ø« Ø¥ØµØ¯Ø§Ø±
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/azkar.json
+    - assets/data/hadiths.json
+    - assets/data/stories.json
+    # ØªØ£ÙƒØ¯ Ù…Ù† Ø¥Ø¶Ø§ÙØ© Ù…Ø¬Ù„Ø¯ Ø§Ù„ØµÙˆØ± Ø¥Ø°Ø§ ÙƒÙ†Øª ØªØ³ØªØ®Ø¯Ù… Ø£ÙŠÙ‚ÙˆÙ†Ø§Øª Ø£Ùˆ ØµÙˆØ± Ø«Ø§Ø¨ØªØ©
+    - assets/images/
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
